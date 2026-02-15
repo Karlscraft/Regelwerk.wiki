@@ -1,1 +1,3 @@
-Welcome to the Regelwerk wiki!
+Das offizielle Regelwerk des Karlscraft Servers. Änderungen vorbehalten.
+
+Rechts findest du das Inhaltsverzeichnis.
