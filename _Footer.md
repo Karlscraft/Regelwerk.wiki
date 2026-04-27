@@ -1,1 +1,21 @@
 [Präambel](https://github.com/Karlscraft/Regelwerk/wiki/Pr%C3%A4ambel)
+
+[§ 1 – Allgemeine Bestimmungen](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-1-%E2%80%93-Allgemeine-Bestimmungen)
+
+[§ 2 – Grundrechte der Spieler](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-2-%E2%80%93-Grundrechte-der-Spieler)
+
+[§ 3 – Grundstücke und Eigentum](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-3-%E2%80%93-Grundst%C3%BCcke-und-Eigentum)
+
+[§ 4 – Verwaltung und Ämter](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-4-%E2%80%93-Verwaltung-und-%C3%84mter)
+
+[§ 5 – Öffentliche Ordnung](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-5-%E2%80%93-%C3%96ffentliche-Ordnung)
+
+[§ 6 – PvP und Gewalt](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-6-%E2%80%93-PvP-und-Gewalt)
+
+[§ 7 – Befehle, Befehlsblöcke und Befehlscomputer](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-7-%E2%80%93-Befehle,-Befehlsbl%C3%B6cke-und-Befehlscomputer)
+
+[§ 8 – Strafbestimmungen](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen)
+
+[§ 9 – Fortgeltung und Ergänzungen](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-9-%E2%80%93-Fortgeltung-und-Erg%C3%A4nzungen)
+
+[§ 10 – Technisch bedingte Vorfälle, Verlust von Gegenständen und Schadensregulierung](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung)
