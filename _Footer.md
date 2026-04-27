@@ -1,1 +1,1 @@
-Footer Test
+[Präambel](https://github.com/Karlscraft/Regelwerk/wiki/Pr%C3%A4ambel)
