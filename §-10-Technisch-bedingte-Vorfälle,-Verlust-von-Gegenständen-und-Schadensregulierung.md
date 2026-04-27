@@ -1,0 +1,53 @@
+# ⑴ Grundsatz
+
+a) Im Falle eines durch technische Fehlfunktionen, Systemanomalien oder anderweitige nicht intendierte Spielzustände verursachten Vorfalls, infolgedessen Gegenstände verloren gehen, Spieler in ihrer Bewegungsfreiheit eingeschränkt werden oder anderweitige erhebliche Nachteile erleiden, ist der betroffene Spieler verpflichtet, den Sachverhalt unverzüglich der zuständigen Instanz zur Prüfung und Bewertung zu melden.
+
+# ⑵ Zuständigkeit
+ 
+a) Die Bearbeitung derartiger Vorfälle obliegt dem serverinternen Gericht als übergeordnete und entscheidungsbefugte Instanz. Dieses prüft den gemeldeten Sachverhalt auf Grundlage der vorgelegten Beweise sowie unter Berücksichtigung der geltenden Regelwerke und entscheidet über etwaige Ausgleichsmaßnahmen.
+
+# ⑶ Nachweispflicht
+
+a) Eine Entschädigung oder Wiederherstellung verlorener Gegenstände kann ausschließlich erfolgen, sofern der betroffene Spieler den Vorfall lückenlos und nachvollziehbar dokumentiert hat.
+
+b) Als geeignete Beweismittel gelten insbesondere ungeschnittene Videoaufzeichnungen des unmittelbaren Vorfalls, erstellt mithilfe entsprechender Aufzeichnungssoftware (z. B. ShadowPlay, Medal.tv oder vergleichbare Programme).
+
+c) Reine Behauptungen, unvollständige Nachweise oder nachträglich rekonstruierte Darstellungen sind grundsätzlich nicht ausreichend.
+
+# ⑷ Verlust von Gegenständen durch technische Fehler
+
+a) Im Falle des Verlusts von Gegenständen infolge nicht bekannter oder nachweislich serverseitiger Fehler kann das Gericht nach eingehender Prüfung entscheiden, dass die verlorenen Gegenstände dem Spieler kostenfrei erneut zur Verfügung gestellt werden.
+
+b) Voraussetzung hierfür ist, dass der Fehler nicht durch das Verhalten des Spielers verursacht oder begünstigt wurde.
+
+# ⑸ Physik- und Kollisionsfehler (z. B. Glitchen durch Blöcke)
+
+a) Bei Vorfällen, in denen Spieler durch Boden, Wände oder andere Strukturen hindurchglitchen und dadurch Schaden erleiden, ist eine Entschädigung nur möglich, wenn zweifelsfrei nachgewiesen werden kann, dass kein fahrlässiges oder bewusst risikobehaftetes Verhalten vorlag.
+
+b) Als fahrlässiges Verhalten gelten insbesondere, jedoch nicht abschließend, die Nutzung von Mechaniken oder Gegenständen wie Enderperlen, Chorusfrüchten oder vergleichbaren Mitteln in potenziell instabilen oder fehleranfälligen Situationen.
+
+c) Die Beweisführung erfolgt gemäß Absatz ⑶.
+
+# ⑹ Ausschluss der Entschädigung bei Fahrlässigkeit
+
+a) Handelt ein Spieler vorsätzlich, grob fahrlässig oder unter Inkaufnahme bekannter Risiken, so ist eine Entschädigung, Wiederherstellung oder sonstige Kompensation grundsätzlich ausgeschlossen.
+
+# ⑺ Mitwirkungspflicht
+
+a) Der betroffene Spieler ist verpflichtet, aktiv an der Aufklärung des Sachverhalts mitzuwirken und sämtliche relevanten Informationen vollständig und wahrheitsgemäß bereitzustellen.
+
+b) Eine Verweigerung der Mitwirkung oder das Zurückhalten relevanter Informationen kann zur Ablehnung des Antrags führen.
+
+# ⑻ Entscheidungsbefugnis
+
+a) Die Entscheidung des Gerichts ist endgültig und bindend. Ein Anspruch auf Entschädigung besteht nicht; es handelt sich stets um eine Einzelfallentscheidung im Ermessen der zuständigen Instanz.
+
+# ⑼ Missbrauch
+
+a) Der vorsätzliche Versuch, durch falsche Angaben, manipulierte Beweise oder Täuschungshandlungen eine unberechtigte Entschädigung zu erlangen, stellt einen schwerwiegenden Regelverstoß dar.
+
+b) In solchen Fällen können disziplinarische Maßnahmen bis hin zum dauerhaften Ausschluss vom Server verhängt werden.
+
+# ⑽ Präventionshinweis
+
+a) Spieler sind angehalten, bei wertvollen Gegenständen oder riskanten Aktivitäten eigenverantwortlich geeignete Vorsichtsmaßnahmen zu treffen, insbesondere durch kontinuierliche Aufzeichnung des Spielgeschehens. Ein Unterlassen solcher Maßnahmen begründet keinen Anspruch auf nachträgliche Kulanz.
