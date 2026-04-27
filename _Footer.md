@@ -19,3 +19,5 @@
 [§ 9 – Fortgeltung und Ergänzungen](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-9-%E2%80%93-Fortgeltung-und-Erg%C3%A4nzungen)
 
 [§ 10 – Technisch bedingte Vorfälle, Verlust von Gegenständen und Schadensregulierung](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung)
+
+[§ 11 – Eigene Dimensionen und deren Erstellung](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-11-%E2%80%93-Eigene-Dimensionen-und-deren-Erstellung)
