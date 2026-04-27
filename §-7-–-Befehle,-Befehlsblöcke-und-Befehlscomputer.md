@@ -16,7 +16,7 @@ c) Die Nutzung von Befehlsblöcken zum Zwecke der materiellen Bereicherung, der 
 
 d) Zulässig ist ausschließlich die Verwendung solcher Befehle, welche dem Nachweis, der Überprüfung, der Verwaltung oder der reinen Teleportation dienen, ohne den Spielfluss materiell zu verfälschen.
 
-⑶ Verwendung von Befehlscomputern
+# ⑶ Verwendung von Befehlscomputern
 
 a) Befehlscomputer, wie sie durch den Mod *ComputerCraft* implementiert sind, dürfen ausschließlich von Operatoren programmiert und verwaltet werden.
 
