@@ -8,7 +8,7 @@ a) Vor der Erstellung einer eigenen Dimension ist zwingend eine vorherige Anmeld
 
 b) Die Erstellung darf erst nach ausdrücklicher Zustimmung durch einen Administrator oder eine gleichwertig befugte Instanz erfolgen.
 
-a) Eine eigenmächtige Erstellung ohne vorherige Genehmigung ist unzulässig.
+c) Eine eigenmächtige Erstellung ohne vorherige Genehmigung ist unzulässig.
 
 # ⑶ Kosten und Zahlungsabwicklung
 
@@ -52,6 +52,6 @@ c) Verstöße können mit empfindlichen Sanktionen bis hin zum dauerhaften Aussc
 d) Missbrauch und Umgehungsversuche  
 Jeglicher Versuch, die Genehmigungspflicht, Zahlungsmodalitäten oder Kontrollmechanismen zu umgehen, wird als vorsätzlicher Regelverstoß gewertet und entsprechend sanktioniert.
 
-# ⑽ Ergänzende Bestimmungen
+# ⑼ Ergänzende Bestimmungen
 
 a) Weitere Details, insbesondere zur Berechnung der Kosten, zur technischen Umsetzung sowie zu Nutzungsrichtlinien, können in gesonderten Dokumentationen geregelt sein und sind ebenfalls verbindlich.
