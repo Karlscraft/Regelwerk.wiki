@@ -1,5 +1,3 @@
-## § 8 – Strafbestimmungen
-
 ### ⑴ Unterscheidung zwischen IC- und OOC-Verstößen
 
 a) Das Sanktionssystem des Servers unterscheidet grundlegend zwischen **In-Character-Straftaten (IC)** und **Out-of-Character-Verstößen (OOC)**. Die Zuordnung eines Verstoßes entscheidet über die anzuwendende Sanktionskategorie.
