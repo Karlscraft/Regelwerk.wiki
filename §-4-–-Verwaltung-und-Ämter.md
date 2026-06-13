@@ -1,4 +1,6 @@
-# ⑴ Administrator
+## § 4 – Verwaltung und Ämter
+
+### ⑴ Administrator
 
 a) Der Administrator ist die höchste Instanz des Servers und zugleich derjenige, der den Server von seinem Rechner aus hostet.
 
@@ -6,7 +8,7 @@ b) Es gibt stets nur einen Administrator. In der Regel ist dieser auch Operator.
 
 c) Der Name des Administrators wird farblich rot gekennzeichnet.
 
-# ⑵ Operatoren
+### ⑵ Operatoren
 
 a) Operatoren sind vom Administrator ernannte Spieler, deren Auswahl großes Vertrauen und Verantwortungsbewusstsein erfordert.
 
@@ -14,13 +16,24 @@ b) Sie sind mit erweiterten Befugnissen ausgestattet und können Verwaltungsakte
 
 c) Ihre Namen sind farblich orange gekennzeichnet.
 
-# ⑶ Moderatoren
+### ⑶ Moderatoren
 
 a) Moderatoren sind für die Überwachung und Einhaltung der Regeln zuständig.
 
 b) Ihre Namen sind farblich grün gekennzeichnet.
 
-# ⑷ Normale Spieler
+c) Moderatoren sind im Rahmen ihrer Tätigkeit befugt, folgende Maßnahmen eigenständig zu ergreifen:
+
+- Ⅰ) Aussprache von Verwarnungen bei geringfügigen Verstößen,
+- Ⅱ) vorübergehende Stummschaltung (Mute) im Chat bei Verstößen gegen § 12,
+- Ⅲ) Kick eines Spielers vom Server bei offensichtlichen oder akuten Regelverstößen,
+- Ⅳ) vorläufige Sperre für die Dauer von höchstens 24 Stunden bei dringendem Handlungsbedarf.
+
+d) Weitergehende Maßnahmen sind ausschließlich den Operatoren und dem Administrator vorbehalten.
+
+e) Moderatoren sind verpflichtet, alle ergriffenen Maßnahmen unverzüglich zu dokumentieren und der Serveradministration zu melden.
+
+### ⑷ Normale Spieler
 
 a) Spieler ohne Amt besitzen weiße Namenskennzeichnung.
 
