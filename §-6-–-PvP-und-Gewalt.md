@@ -1,8 +1,8 @@
-# ⑴ Grundsatz
+### ⑴ Grundsatz
 
 a) Spieler gegen Spieler Kämpfe (PvP) sind grundsätzlich untersagt.
 
-# ⑵ Ausnahmen
+### ⑵ Ausnahmen
 
 a) PvP ist nur in ausdrücklich ausgewiesenen Zonen oder mit ausdrücklicher gegenseitiger Zustimmung erlaubt.
 
