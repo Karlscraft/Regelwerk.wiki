@@ -1,5 +1,3 @@
-## § 5 – Öffentliche Ordnung
-
 ### ⑴ Allgemeine Bauordnung
 
 a) Alle Bauwerke haben sich am serverweiten Ziel des detailgetreuen Nachbaus der Stadt Karlsruhe zu orientieren.
