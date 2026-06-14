@@ -1,5 +1,3 @@
-## § 4 – Verwaltung und Ämter
-
 ### ⑴ Administrator
 
 a) Der Administrator ist die höchste Instanz des Servers und zugleich derjenige, der den Server von seinem Rechner aus hostet.
