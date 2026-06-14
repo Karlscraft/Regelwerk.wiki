@@ -1,5 +1,3 @@
-## § 3 – Grundstücke und Eigentum
-
 ### ⑴ Erwerb von Grundstücken
 
 a) Grundstücksgrenzen werden von den Spielern selbst festgelegt und im System von ForgeEssentials registriert.
