@@ -1,10 +1,10 @@
-# ⑴ Geltungsbereich
+### ⑴ Geltungsbereich
 
 a) Dieses Grundgesetz gilt für sämtliche Aktivitäten, Handlungen und Unterlassungen innerhalb des Karlscraft-Servers.
 
 b) Jeder Spieler erkennt mit dem erstmaligen Betreten des Servers die Bestimmungen dieses Grundgesetzes als verbindlich an.
 
-# ⑵ Zielsetzung
+### ⑵ Zielsetzung
 
 a) Oberstes serverweites Ziel ist der detailgetreue Nachbau der Stadt Karlsruhe. Dieses Ziel hat stets Vorrang vor individuellen Interessen.
 
