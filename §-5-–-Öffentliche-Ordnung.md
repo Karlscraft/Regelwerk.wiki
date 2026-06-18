@@ -10,15 +10,13 @@ d) Bei der Errichtung von Bauwerken sind die tatsächlichen Maßstäbe und Propo
 
 e) Größere Bauprojekte sind vor Baubeginn der Serveradministration zur Prüfung vorzulegen. Die Serveradministration ist befugt, Auflagen zu erteilen oder die Genehmigung zu verweigern.
 
-f) Bereits errichtete Bauwerke, die den Anforderungen dieses Absatzes nicht entsprechen, können auf Anordnung des Administrators nachgebessert oder entfernt werden. Dem betroffenen Spieler ist hierfür eine angemessene Frist einzuräumen.
+f) Bereits errichtete Bauwerke, die den Anforderungen dieses Absatzes nicht entsprechen, können auf Anordnung des Administrators nachgebessert oder entfernt werden. Dem betroffenen Spieler ist hierfür eine angemessene Frist.
 
 ### ⑵ Verhalten im Straßen- und Bahnverkehr
 
-a) Für den Straßenverkehr gelten die Bestimmungen der Straßenverkehrsordnung (StVO).
+a) Für sämtliche Formen des Verkehrs auf dem Server, insbesondere den Straßen- und Schienenverkehr, gilt der Auslegungsgrundsatz des § 1 ⑶: Es finden die einschlägigen realen Regelwerke (z. B. Straßenverkehrsordnung, Eisenbahn-Bau- und Betriebsordnung) sinngemäß Anwendung, soweit sie mit den technischen Gegebenheiten des Servers vereinbar sind.
 
-b) Für den Bahnverkehr gelten die Bestimmungen der Eisenbahn-Bau- und Betriebsordnung (EBO).
-
-c) Weitere externe Regelwerke sind sinngemäß heranzuziehen, soweit sie anwendbar sind.
+b) Die vorstehende Aufzählung ist nicht abschließend und dient lediglich der Veranschaulichung; sie schließt die sinngemäße Anwendung weiterer einschlägiger Regelwerke nicht aus.
 
 ### ⑶ Öffentliche Sicherheit
 
