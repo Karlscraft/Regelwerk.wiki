@@ -30,7 +30,7 @@ d) Der zulässige Einsatz beschränkt sich auf Kontroll-, Verwaltungs- und Dokum
 
 a) Jeglicher Versuch, durch Befehle, Befehlsblöcke oder Befehlscomputer die Spielmechanik in einer Weise zu beeinflussen, die dem Gleichgewicht des Servers, den festgelegten Zielen oder den Rechten Dritter zuwiderläuft, ist untersagt.
 
-b) Zuwiderhandlungen werden gemäß § 8 (Strafbestimmungen) geahndet.
+b) Zuwiderhandlungen werden gemäß [§ 8](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen) geahndet.
 
 ### ⑸ Vorrang der Eigenverantwortung
 
