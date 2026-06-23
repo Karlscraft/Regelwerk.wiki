@@ -8,7 +8,7 @@ a) Beschwerden über das Verhalten anderer Spieler oder Anzeigen wegen Regelvers
 
 b) Das Polizeipräsidium ist ein physisch auf dem Server errichtetes Gebäude und dient als erste Anlaufstelle für spielerbezogene Anliegen.
 
-c) Die zuständige Serveradministration prüft die eingegangene Anzeige und entscheidet über die weiteren Schritte, einschließlich einer möglichen Eröffnung eines Verfahrens vor dem serverinternen Gericht gemäß § 14.
+c) Die zuständige Serveradministration prüft die eingegangene Anzeige und entscheidet über die weiteren Schritte, einschließlich einer möglichen Eröffnung eines Verfahrens vor dem serverinternen Gericht gemäß [§ 14](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-14-%E2%80%93-Serverinternes-Gericht).
 
 d) Jeder Spieler hat das Recht, eine Anzeige zu erstatten; ein Anspruch auf Strafverfolgung besteht jedoch nicht.
 
