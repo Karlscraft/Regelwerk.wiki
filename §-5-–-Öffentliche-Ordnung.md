@@ -10,11 +10,11 @@ d) Bei der Errichtung von Bauwerken sind die tatsächlichen Maßstäbe und Propo
 
 e) Größere Bauprojekte sind vor Baubeginn der Serveradministration zur Prüfung vorzulegen. Die Serveradministration ist befugt, Auflagen zu erteilen oder die Genehmigung zu verweigern.
 
-f) Bereits errichtete Bauwerke, die den Anforderungen dieses Absatzes nicht entsprechen, können auf Anordnung des Administrators nachgebessert oder entfernt werden. Dem betroffenen Spieler ist hierfür eine angemessene Frist.
+f) Bereits errichtete Bauwerke, die den Anforderungen dieses Absatzes nicht entsprechen, können auf Anordnung des Administrators nachgebessert oder entfernt werden. Dem betroffenen Spieler ist hierfür eine angemessene Frist einzuräumen.
 
 ### ⑵ Verhalten im Straßen- und Bahnverkehr
 
-a) Für sämtliche Formen des Verkehrs auf dem Server, insbesondere den Straßen- und Schienenverkehr, gilt der Auslegungsgrundsatz des § 1 ⑶: Es finden die einschlägigen realen Regelwerke (z. B. Straßenverkehrsordnung, Eisenbahn-Bau- und Betriebsordnung) sinngemäß Anwendung, soweit sie mit den technischen Gegebenheiten des Servers vereinbar sind.
+a) Für sämtliche Formen des Verkehrs auf dem Server, insbesondere den Straßen- und Schienenverkehr, gilt der Auslegungsgrundsatz des [§ 1 ⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-1-%E2%80%93-Allgemeine-Bestimmungen#-subsidi%C3%A4re-anwendung-realer-regelwerke): Es finden die einschlägigen realen Regelwerke (z. B. Straßenverkehrsordnung, Eisenbahn-Bau- und Betriebsordnung) sinngemäß Anwendung, soweit sie mit den technischen Gegebenheiten des Servers vereinbar sind.
 
 b) Die vorstehende Aufzählung ist nicht abschließend und dient lediglich der Veranschaulichung; sie schließt die sinngemäße Anwendung weiterer einschlägiger Regelwerke nicht aus.
 
@@ -26,12 +26,10 @@ b) Öffentliche Einrichtungen sind pfleglich zu behandeln und in funktionsfähig
 
 ### ⑷ Koordinatensystem und Koordinatenrechner
 
-a) Die Serveradministration stellt einen Koordinatenrechner bereit, der auf Grundlage von OpenStreetMap-Daten Realweltkoordinaten in die entsprechenden Minecraft-Koordinaten des Servers umrechnet. Der Koordinatenrechner ist unter folgender Adresse erreichbar: **https://github.com/Karlscraft/Tools/Koordinatenrechner**
+a) Die Serveradministration stellt ein Tool zur Umrechnung von Realweltkoordinaten in Minecraft-Koordinaten bereit. Die damit ermittelten Koordinaten gelten als verbindlicher Richtwert für die Positionierung von Bauwerken auf dem Server. Details zum Tool sind dem Karlscraft-Ratgeber zu entnehmen.
 
-b) Alle Bauwerke sind an den Koordinaten zu errichten, die der Koordinatenrechner für den jeweiligen Realweltstandort ausweist. Diese Koordinaten gelten als verbindlicher Richtwert für die Positionierung von Bauwerken auf dem Server.
+b) Spieler, die ihr Bauwerk nachweislich auf Grundlage der ermittelten Koordinaten errichtet haben, sind vor Konsequenzen hinsichtlich der Positionierung ihres Bauwerks geschützt. Dies gilt auch bei technisch unvermeidbaren geringfügigen Abweichungen.
 
-c) Spieler, die ihr Bauwerk nachweislich auf Grundlage der vom Koordinatenrechner ermittelten Koordinaten errichtet haben, sind vor Konsequenzen hinsichtlich der Positionierung ihres Bauwerks geschützt. Dies gilt auch dann, wenn geringfügige Abweichungen technisch unvermeidbar waren.
+c) Der Schutz gemäß Absatz b) entfällt, sofern nachgewiesen wird, dass der Spieler das Umrechnungstool nicht genutzt oder die ermittelten Koordinaten wissentlich ignoriert hat.
 
-d) Der Schutz gemäß Absatz c) entfällt, sofern nachgewiesen wird, dass der Spieler den Koordinatenrechner nicht genutzt oder die ermittelten Koordinaten wissentlich ignoriert hat.
-
-e) Die Serveradministration ist berechtigt, den Koordinatenrechner jederzeit zu aktualisieren. Bereits errichtete Bauwerke genießen bei einer nachträglichen Aktualisierung Bestandsschutz hinsichtlich ihrer Positionierung, sofern sie zum Zeitpunkt der Errichtung den damals geltenden Koordinaten entsprachen.
+d) Bereits errichtete Bauwerke genießen bei einer nachträglichen Aktualisierung des Tools Bestandsschutz hinsichtlich ihrer Positionierung, sofern sie zum Zeitpunkt der Errichtung den damals geltenden Koordinaten entsprachen.
