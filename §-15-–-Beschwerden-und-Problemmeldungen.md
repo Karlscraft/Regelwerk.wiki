@@ -35,4 +35,4 @@ d) Die Entscheidung des Administrators ist endgültig und nicht weiter anfechtba
 
 ### ⑸ Missbrauch
 
-a) Wiederholte oder offensichtlich mutwillige Anzeigen ohne sachliche Grundlage können als Regelverstoß gewertet und gemäß § 8 geahndet werden.
+a) Wiederholte oder offensichtlich mutwillige Anzeigen ohne sachliche Grundlage können als Regelverstoß gewertet und gemäß [§ 8](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen) geahndet werden.
