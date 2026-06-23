@@ -33,3 +33,10 @@ b) Spieler, die ihr Bauwerk nachweislich auf Grundlage der ermittelten Koordinat
 c) Der Schutz gemäß Absatz b) entfällt, sofern nachgewiesen wird, dass der Spieler das Umrechnungstool nicht genutzt oder die ermittelten Koordinaten wissentlich ignoriert hat.
 
 d) Bereits errichtete Bauwerke genießen bei einer nachträglichen Aktualisierung des Tools Bestandsschutz hinsichtlich ihrer Positionierung, sofern sie zum Zeitpunkt der Errichtung den damals geltenden Koordinaten entsprachen.
+
+### ⑸ Nutzung öffentlichen Landes
+a) Auf nicht erworbenem (öffentlichem) Land ist der Abbau von Blöcken technisch durch ForgeEssentials grundsätzlich unterbunden; ausgenommen hiervon sind Holz und Pflanzen, welche frei geerntet werden dürfen.
+
+b) Trotz der technischen Freigabe ist beim Ernten von Holz und Pflanzen auf öffentlichem Land Rücksicht auf das Gesamtbild und die Nachhaltigkeit der Umgebung zu nehmen; großflächige Rodungen ohne erkennbaren Zweck sind zu vermeiden.
+
+c) Versuche, den technischen Schutz öffentlichen Landes zu umgehen, etwa durch Exploits oder unzulässige Modifikationen gemäß [§ 13](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-13-%E2%80%93-Hacks,-Cheat%E2%80%90Clients-und-unzul%C3%A4ssige-Modifikationen), stellen einen schwerwiegenden Regelverstoß dar und werden gemäß [§ 8](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen) geahndet.
