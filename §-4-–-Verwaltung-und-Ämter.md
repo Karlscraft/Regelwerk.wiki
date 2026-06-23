@@ -23,7 +23,7 @@ b) Ihre Namen sind farblich grün gekennzeichnet.
 c) Moderatoren sind im Rahmen ihrer Tätigkeit befugt, folgende Maßnahmen eigenständig zu ergreifen:
 
 - Ⅰ) Aussprache von Verwarnungen bei geringfügigen Verstößen,
-- Ⅱ) vorübergehende Stummschaltung (Mute) im Chat bei Verstößen gegen § 12,
+- Ⅱ) vorübergehende Stummschaltung (Mute) im Chat bei Verstößen gegen [§ 12](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-12-%E2%80%93-Chat%E2%80%90Verhalten-und-Umgangston),
 - Ⅲ) Kick eines Spielers vom Server bei offensichtlichen oder akuten Regelverstößen,
 - Ⅳ) vorläufige Sperre für die Dauer von höchstens 24 Stunden bei dringendem Handlungsbedarf.
 
