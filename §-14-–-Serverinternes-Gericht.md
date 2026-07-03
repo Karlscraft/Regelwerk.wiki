@@ -20,7 +20,7 @@ e) Ein Spieler, der selbst am Vorfall beteiligt ist, kann nicht als Richter fung
 
 ### ⑶ Verfahren
 
-a) Ein Verfahren vor dem serverinternen Gericht wird auf Grundlage einer beim Polizeipräsidium eingereichten Anzeige gemäß § 15 oder auf direkte Anordnung des Administrators eröffnet.
+a) Ein Verfahren vor dem serverinternen Gericht wird auf Grundlage einer beim Polizeipräsidium eingereichten Anzeige gemäß [§ 15](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-15-%E2%80%93-Beschwerden-und-Problemmeldungen) oder auf direkte Anordnung des Administrators eröffnet.
 
 b) Dem beschuldigten Spieler ist vor Urteilsverkündung Gelegenheit zur Stellungnahme zu geben (Anhörungsrecht); die Anhörung findet im Gerichtsgebäude statt.
 
@@ -32,7 +32,7 @@ d) Entscheidungen werden schriftlich festgehalten und dem betroffenen Spieler mi
 
 a) Entscheidungen des Richters sind bindend und treten mit ihrer Bekanntgabe in Kraft.
 
-b) Sie können durch ein Einspruchsverfahren gemäß § 15 ⑷ angefochten werden; die letztinstanzliche Entscheidung liegt beim Administrator.
+b) Sie können durch ein Einspruchsverfahren gemäß [§ 15 ⑷](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-15-%E2%80%93-Beschwerden-und-Problemmeldungen#-einspruch-gegen-urteile-des-richters) angefochten werden; die letztinstanzliche Entscheidung liegt beim Administrator.
 
 ### ⑸ Protokollierung
 
