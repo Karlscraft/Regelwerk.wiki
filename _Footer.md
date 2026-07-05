@@ -29,3 +29,11 @@
 [§ 14 – Serverinternes Gericht](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-14-%E2%80%93-Serverinternes-Gericht)
 
 [§ 15 – Beschwerden und Problemmeldungen](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-15-%E2%80%93-Beschwerden-und-Problemmeldungen)
+
+[§ 16 – Serverzugang und Spielerrollen](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-16-%E2%80%93-Serverzugang-und-Spielerrollen)
+
+[§ 17 – Wirtschaftssystem](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-17-%E2%80%93-Wirtschaftssystem)
+
+[§ 18 – Integrität der Serververwaltung und Pay2Win‐Verbot](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-18-%E2%80%93-Integrit%C3%A4t-der-Serververwaltung-und-Pay2Win%E2%80%90Verbot)
+
+
