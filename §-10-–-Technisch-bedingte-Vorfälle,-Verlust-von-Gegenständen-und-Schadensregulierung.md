@@ -26,7 +26,7 @@ c) Reine Behauptungen, unvollständige Nachweise oder nachträglich rekonstruier
 
 ### ⑷ Verlust von Gegenständen durch technische Fehler
 
-a) Im Falle des Verlusts von Gegenständen infolge nicht bekannter oder nachweislich serverseitiger Fehler kann das Gericht nach eingehender Prüfung entscheiden, dass die verlorenen Gegenstände dem Spieler kostenfrei erneut zur Verfügung gestellt werden.
+a) Im Falle des Verlusts von Gegenständen infolge nicht bekannter oder nachweislich serverseitiger Fehler kann die zuständige Instanz gemäß Absatz [⑵](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-zust%C3%A4ndigkeit) nach eingehender Prüfung entscheiden, dass die verlorenen Gegenstände dem Spieler kostenfrei erneut zur Verfügung gestellt werden.
 
 b) Voraussetzung hierfür ist, dass der Fehler nicht durch das Verhalten des Spielers verursacht oder begünstigt wurde.
 
