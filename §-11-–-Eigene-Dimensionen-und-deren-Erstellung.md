@@ -12,7 +12,7 @@ c) Eine eigenmächtige Erstellung ohne vorherige Genehmigung ist unzulässig.
 
 ### ⑶ Kosten und Zahlungsabwicklung
 
-a) Die Erstellung einer eigenen Dimension ist mit erheblichen Kosten verbunden, deren Höhe serverseitig festgelegt ist.
+a) Die Erstellung einer eigenen Dimension ist mit erheblichen Kosten verbunden. Die Höhe des jeweils geltenden Betrages wird durch die Serveradministration festgelegt und in geeigneter Form bekannt gegeben.
 
 b) Die vollständige Zahlung des entsprechenden Betrages ist vor Beginn der Erstellung zu leisten.
 
