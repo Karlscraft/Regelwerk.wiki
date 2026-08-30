@@ -1,5 +1,3 @@
-## § 9 – Fortgeltung und Ergänzungen
-
 ### ⑴ Dynamische Anpassung
 
 a) Dieses Grundgesetz unterliegt der fortlaufenden Anpassung und Erweiterung durch die zuständigen Organe.
