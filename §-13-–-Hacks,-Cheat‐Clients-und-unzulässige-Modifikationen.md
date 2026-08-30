@@ -2,7 +2,7 @@
 
 a) Die Verwendung von Modifikationen, Clientanpassungen, Hilfsprogrammen oder Cheat-Clients, die dem Spieler ungerechtfertigte spielmechanische Vorteile gegenüber anderen Spielern oder gegenüber den geltenden Regeln verschaffen, ist strikt untersagt.
 
-b) Dieser Paragraf gilt ergänzend zu § 7 und bezieht sich ausdrücklich auf clientseitig installierte Zusatzsoftware, nicht auf serverseitige Befehle oder Befehlsblöcke.
+b) Dieser Paragraf gilt ergänzend zu [§ 7](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-7-%E2%80%93-Befehle,-Befehlsbl%C3%B6cke-und-Befehlscomputer) und bezieht sich ausdrücklich auf clientseitig installierte Zusatzsoftware, nicht auf serverseitige Befehle oder Befehlsblöcke.
 
 ### ⑵ Unzulässige Modifikationen
 
@@ -31,6 +31,6 @@ b) Die Berufung auf Unkenntnis über die Wirkungsweise einer Modifikation entbin
 
 ### ⑸ Sanktionen
 
-a) Verstöße gegen diesen Paragrafen stellen schwerwiegende Regelverletzungen dar und werden gemäß § 8 geahndet.
+a) Verstöße gegen diesen Paragrafen stellen schwerwiegende Regelverletzungen dar und werden gemäß [§ 8](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen) geahndet.
 
 b) Bei erstmaligem Nachweis ist in der Regel eine temporäre Sperrung vorgesehen; bei wiederholtem oder besonders schwerem Verstoß kann eine dauerhafte Sperrung verhängt werden.
