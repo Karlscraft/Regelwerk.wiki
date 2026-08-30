@@ -49,8 +49,7 @@ b) Da bei der Erstellung automatisch serverseitige Datenstrukturen (insbesondere
 
 c) Verstöße können mit empfindlichen Sanktionen bis hin zum dauerhaften Ausschluss vom Server geahndet werden.
 
-d) Missbrauch und Umgehungsversuche  
-Jeglicher Versuch, die Genehmigungspflicht, Zahlungsmodalitäten oder Kontrollmechanismen zu umgehen, wird als vorsätzlicher Regelverstoß gewertet und entsprechend sanktioniert.
+d) Jeglicher Versuch, die Genehmigungspflicht, Zahlungsmodalitäten oder Kontrollmechanismen zu umgehen, wird als vorsätzlicher Regelverstoß gewertet und entsprechend sanktioniert.
 
 ### ⑼ Ergänzende Bestimmungen
 
