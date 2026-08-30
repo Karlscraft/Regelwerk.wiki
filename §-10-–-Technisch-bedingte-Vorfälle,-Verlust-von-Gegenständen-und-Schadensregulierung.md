@@ -7,8 +7,14 @@ b) Eine Verpflichtung zur Meldung besteht nicht. Die Meldung dient der Aufkläru
 c) Beabsichtigt der betroffene Spieler, eine Entschädigung oder Wiederherstellung gemäß den nachfolgenden Absätzen zu erwirken, setzt dies eine Meldung sowie die Erfüllung der Nachweispflicht gemäß Absatz [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-nachweispflicht) voraus.
 
 ### ⑵ Zuständigkeit
- 
-a) Die Bearbeitung derartiger Vorfälle obliegt dem serverinternen Gericht als übergeordnete und entscheidungsbefugte Instanz. Dieses prüft den gemeldeten Sachverhalt auf Grundlage der vorgelegten Beweise sowie unter Berücksichtigung der geltenden Regelwerke und entscheidet über etwaige Ausgleichsmaßnahmen.
+
+a) Technisch bedingte Vorfälle sind ihrer Natur nach Out-of-Character-Angelegenheiten. Ihre Bearbeitung obliegt ausschließlich den Moderatoren sowie dem Administrator.
+
+b) Das serverinterne Gericht gemäß [§ 14](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-14-%E2%80%93-Serverinternes-Gericht) ist für Vorfälle nach diesem Paragrafen nicht zuständig. Seine Zuständigkeit beschränkt sich auf Sachverhalte innerhalb der Spielfiktion.
+
+c) Die Meldung erfolgt per [E-Mail](mailto:karlscraft@outlook.de) an die Serveradministration oder über das öffentliche [Support-Repository](https://github.com/Karlscraft/Support) gemäß [§ 15 ⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-15-%E2%80%93-Beschwerden-und-Problemmeldungen#-technische-probleme-und-sonstige-anliegen).
+
+d) Die zuständige Instanz prüft den gemeldeten Sachverhalt auf Grundlage der vorgelegten Beweise sowie unter Berücksichtigung der geltenden Regelwerke und entscheidet über etwaige Ausgleichsmaßnahmen.
 
 ### ⑶ Nachweispflicht
 
