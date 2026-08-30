@@ -58,3 +58,13 @@ a) Mögliche Strafen umfassen:
 a) Über die Verhängung und Ausführung von Strafen entscheidet ausschließlich das zuständige Gericht des Servers.
 
 b) Das Gericht hat im Rahmen seiner Entscheidungsfindung stets die Prinzipien der Verhältnismäßigkeit und der Gerechtigkeit zu wahren.
+
+### ⑺ Verhältnis zu Discord-Sanktionen
+
+a) Sanktionen, die auf dem Server verhängt werden, können sich je nach Schwere des zugrundeliegenden Verstoßes auch auf die Mitgliedschaft im zugehörigen Discord-Server auswirken.
+
+b) Ein dauerhafter Ausschluss vom Server zieht in der Regel auch den Ausschluss aus dem Discord-Server nach sich, sofern der Verstoß die Gemeinschaft als Ganzes betrifft.
+
+c) Umgekehrt kann ein schwerwiegender Verstoß gegen die Discord-Regeln auch Auswirkungen auf den Spielzugang nach sich ziehen, sofern die Serveradministration dies als gerechtfertigt erachtet.
+
+d) Über die jeweilige Übertragung einer Sanktion auf das andere System entscheidet die Serveradministration im Einzelfall.
