@@ -20,7 +20,7 @@ c) Die Abbuchung erfolgt durch die Serveradministration; ein eigenständiges Umg
 
 ### ⑷ Durchführung der Erstellung
 
-a) Nach erfolgter Genehmigung und abgeschlossener Zahlung ist der Spieler berechtigt, die Dimension eigenständig unter Verwendung der vorgesehenen Mechanismen (z. B. Dimension Builder, Book Binder) zu erstellen.
+a) Nach erfolgter Genehmigung und abgeschlossener Zahlung ist der Spieler berechtigt, die Dimension eigenständig unter Verwendung der hierfür vorgesehenen technischen Mechanismen zu erstellen.
 
 ### ⑸ Eigentum und Nutzung
 
