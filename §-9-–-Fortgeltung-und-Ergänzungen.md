@@ -12,7 +12,7 @@ a) Dieses Grundgesetz ist nicht als abgeschlossenes Werk zu betrachten.
 
 b) Es bildet die Grundlage, auf welcher zukünftige Bestimmungen, Kapitel und Paragraphen aufbauend ergänzt werden können.
 
-### ⑷ Bekanntgabe von Änderungen *(neu)*
+### ⑷ Bekanntgabe von Änderungen
 
 a) Änderungen an diesem Grundgesetz werden durch die Serveradministration in geeigneter Form veröffentlicht und den Spielern zur Kenntnis gebracht.
 
