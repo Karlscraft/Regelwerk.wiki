@@ -36,7 +36,7 @@ a) Bei Vorfällen, in denen Spieler durch Boden, Wände oder andere Strukturen h
 
 b) Als fahrlässiges Verhalten gelten insbesondere, jedoch nicht abschließend, die Nutzung von Mechaniken oder Gegenständen wie Enderperlen, Chorusfrüchten oder vergleichbaren Mitteln in potenziell instabilen oder fehleranfälligen Situationen.
 
-c) Die Beweisführung erfolgt gemäß Absatz ⑶.
+c) Die Beweisführung erfolgt gemäß Absatz [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-nachweispflicht).
 
 ### ⑹ Ausschluss der Entschädigung bei Fahrlässigkeit
 
