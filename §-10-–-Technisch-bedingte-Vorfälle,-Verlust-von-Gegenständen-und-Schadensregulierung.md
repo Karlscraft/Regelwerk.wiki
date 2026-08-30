@@ -1,6 +1,10 @@
 ### ⑴ Grundsatz
 
-a) Im Falle eines durch technische Fehlfunktionen, Systemanomalien oder anderweitige nicht intendierte Spielzustände verursachten Vorfalls, infolgedessen Gegenstände verloren gehen, Spieler in ihrer Bewegungsfreiheit eingeschränkt werden oder anderweitige erhebliche Nachteile erleiden, ist der betroffene Spieler verpflichtet, den Sachverhalt unverzüglich der zuständigen Instanz zur Prüfung und Bewertung zu melden.
+a) Im Falle eines durch technische Fehlfunktionen, Systemanomalien oder anderweitige nicht intendierte Spielzustände verursachten Vorfalls, infolgedessen Gegenstände verloren gehen, Spieler in ihrer Bewegungsfreiheit eingeschränkt werden oder anderweitige erhebliche Nachteile erleiden, wird dem betroffenen Spieler empfohlen, den Sachverhalt der zuständigen Instanz zur Prüfung und Bewertung zu melden.
+
+b) Eine Verpflichtung zur Meldung besteht nicht. Die Meldung dient der Aufklärung der Ursache sowie der Abwendung vergleichbarer Vorfälle.
+
+c) Beabsichtigt der betroffene Spieler, eine Entschädigung oder Wiederherstellung gemäß den nachfolgenden Absätzen zu erwirken, setzt dies eine Meldung sowie die Erfüllung der Nachweispflicht gemäß Absatz [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-nachweispflicht) voraus.
 
 ### ⑵ Zuständigkeit
  
