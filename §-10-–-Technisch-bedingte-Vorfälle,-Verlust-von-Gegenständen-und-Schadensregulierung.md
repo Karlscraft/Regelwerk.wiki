@@ -50,7 +50,7 @@ b) Eine Verweigerung der Mitwirkung oder das Zurückhalten relevanter Informatio
 
 ### ⑻ Entscheidungsbefugnis
 
-a) Die Entscheidung des Gerichts ist endgültig und bindend. Ein Anspruch auf Entschädigung besteht nicht; es handelt sich stets um eine Einzelfallentscheidung im Ermessen der zuständigen Instanz.
+a) Die Entscheidung der zuständigen Instanz gemäß Absatz [⑵](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-zust%C3%A4ndigkeit) ist endgültig und bindend. Ein Anspruch auf Entschädigung besteht nicht; es handelt sich stets um eine Einzelfallentscheidung in deren Ermessen.
 
 ### ⑼ Missbrauch
 
@@ -61,3 +61,11 @@ b) In solchen Fällen können disziplinarische Maßnahmen bis hin zum dauerhafte
 ### ⑽ Präventionshinweis
 
 a) Spieler sind angehalten, bei wertvollen Gegenständen oder riskanten Aktivitäten eigenverantwortlich geeignete Vorsichtsmaßnahmen zu treffen, insbesondere durch kontinuierliche Aufzeichnung des Spielgeschehens. Ein Unterlassen solcher Maßnahmen begründet keinen Anspruch auf nachträgliche Kulanz.
+
+### ⑾ Datenschutz bei Beweismaterial
+
+a) Im Rahmen der Beweisführung gemäß Absatz [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-nachweispflicht) können zwangsläufig auch andere Spieler in Bild- oder Tonaufnahmen erscheinen.
+
+b) Mit der Anerkennung dieses Grundgesetzes gemäß [§ 1 ⑴](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-1-%E2%80%93-Allgemeine-Bestimmungen#-geltungsbereich) erklärt sich jeder Spieler damit einverstanden, dass im Rahmen der Konfliktbearbeitung und Schadensregulierung entsprechende Aufnahmen erstellt, eingereicht und durch die zuständige Instanz sowie, bei Verfahren innerhalb der Spielfiktion, durch den Richter eingesehen werden können.
+
+c) Die Verwendung des Beweismaterials ist ausschließlich auf den Zweck der jeweiligen Verfahrensbearbeitung beschränkt. Eine Verwendung außerhalb dieses Rahmens, insbesondere eine Weitergabe an Dritte oder eine öffentliche Verbreitung, ist ohne Zustimmung der abgebildeten Personen unzulässig und kann selbst einen Regelverstoß gemäß [§ 8](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen) begründen.
