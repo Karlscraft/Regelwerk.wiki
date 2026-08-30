@@ -20,7 +20,7 @@ d) Die zuständige Instanz prüft den gemeldeten Sachverhalt auf Grundlage der v
 
 a) Eine Entschädigung oder Wiederherstellung verlorener Gegenstände kann ausschließlich erfolgen, sofern der betroffene Spieler den Vorfall lückenlos und nachvollziehbar dokumentiert hat.
 
-b) Als geeignete Beweismittel gelten insbesondere ungeschnittene Videoaufzeichnungen des unmittelbaren Vorfalls, erstellt mithilfe entsprechender Aufzeichnungssoftware (z. B. ShadowPlay, Medal.tv oder vergleichbare Programme).
+b) Als geeignetes Beweismittel gilt insbesondere eine ungeschnittene Videoaufzeichnung des unmittelbaren Vorfalls.
 
 c) Reine Behauptungen, unvollständige Nachweise oder nachträglich rekonstruierte Darstellungen sind grundsätzlich nicht ausreichend.
 
