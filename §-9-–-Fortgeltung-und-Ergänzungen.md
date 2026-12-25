@@ -18,4 +18,4 @@ a) Änderungen an diesem Grundgesetz werden durch die Serveradministration in ge
 
 b) Änderungen treten mit ihrer Veröffentlichung in Kraft, sofern nicht ausdrücklich ein abweichender Zeitpunkt genannt wird.
  
-c) Eine erneute ausdrückliche Zustimmung der Spieler zu einzelnen Änderungen ist nicht erforderlich; die Zustimmung zu künftigen, im Rahmen von [§ 9 ⑴](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-9-%E2%80%93-Fortgeltung-und-Erg%C3%A4nzungen#-dynamische-anpassung) vorgenommenen Anpassungen wurde bereits mit der Anerkennung dieses Grundgesetzes gemäß [§ 1 ⑴](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-1-%E2%80%93-Allgemeine-Bestimmungen#-geltungsbereich) erteilt.
+c) Eine erneute ausdrückliche Zustimmung der Spieler zu einzelnen Änderungen ist nicht erforderlich; die Zustimmung zu künftigen, im Rahmen von [§ 9 ⑴](#-dynamische-anpassung) vorgenommenen Anpassungen wurde bereits mit der Anerkennung dieses Grundgesetzes gemäß [§ 1 ⑴](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-1-%E2%80%93-Allgemeine-Bestimmungen#-geltungsbereich) erteilt.

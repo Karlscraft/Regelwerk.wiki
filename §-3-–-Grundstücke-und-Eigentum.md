@@ -1,12 +1,16 @@
 ### ⑴ Erwerb von Grundstücken
 
-a) Grundstücksgrenzen werden von den Spielern selbst festgelegt und im System von ForgeEssentials registriert.
+a) Grundstücksgrenzen werden von den Spielern selbst in Länge, Breite und Höhe festgelegt und im System von ForgeEssentials registriert.
 
-b) Der Erwerb setzt ausreichende finanzielle Mittel voraus.
+b) Ein Grundstück umfasst ausschließlich den beim Erwerb markierten Raum. Der darüber- und darunterliegende Raum ist nicht Bestandteil des Grundstücks.
+
+c) Der Kaufpreis beträgt 1 € je Kubikmeter. Der Erwerb setzt ausreichende finanzielle Mittel voraus.
+
+d) Der Spieler ist selbst dafür verantwortlich, den Raum so zu bemessen, dass dieser sein Bauvorhaben einschließlich Keller, Fundament und Dach vollständig umfasst.
 
 ### ⑵ Schutz von Grundstücken
 
-a) Jedes erworbene Grundstück genießt Schutz vor unbefugten Eingriffen.
+a) Jedes erworbene Grundstück genießt Schutz vor unbefugten Eingriffen. Der Schutz beschränkt sich auf den erworbenen Raum.
 
 b) Eingriffe in fremde Grundstücke, auch mittels Modifikationen wie *Chisels & Bits*, sind unzulässig.
 

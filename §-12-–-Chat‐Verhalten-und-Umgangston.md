@@ -31,7 +31,7 @@ b) Das Schweigen auf einen Regelverstoß begründet keine Mitverantwortung des B
 
 a) Der Server verfügt über einen durch ForgeEssentials betriebenen automatischen Schimpfwortfilter. Dieser erkennt die Verwendung festgelegter unzulässiger Ausdrücke im Chat und zieht dem betreffenden Spieler automatisch 20 Healthpoints (HP) ab.
 
-b) Die Auslösung des Filters gilt als dokumentierter Regelverstoß und kann als Grundlage für weitergehende Sanktionen gemäß Absatz [⑹](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-12-%E2%80%93-Chat%E2%80%90Verhalten-und-Umgangston#-sanktionen) herangezogen werden.
+b) Die Auslösung des Filters gilt als dokumentierter Regelverstoß und kann als Grundlage für weitergehende Sanktionen gemäß Absatz [⑹](#-sanktionen) herangezogen werden.
 
 c) Die Liste der gefilterten Ausdrücke wird durch die Serveradministration gepflegt und ist nicht öffentlich einsehbar.
 

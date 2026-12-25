@@ -45,17 +45,17 @@ f) Weichen die Angaben beider Werkzeuge im Einzelfall voneinander ab, wirkt sich
 
 a) Als einheitliche Bezugshöhe für die Errichtung von Bauwerken gilt die Y-Koordinate 63. Sie entspricht dem Meeresspiegel der Spielwelt; ihr ist die Höhenlage des Marktplatzes gleichgesetzt.
 
-b) Bauwerke sind grundsätzlich auf dieser Bezugshöhe zu errichten. Die von den Werkzeugen gemäß Absatz [⑷](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-5-%E2%80%93-%C3%96ffentliche-Ordnung#-koordinatensystem-und-koordinatenrechner) ermittelten Höhenangaben sind hierfür nicht maßgeblich.
+b) Bauwerke sind grundsätzlich auf dieser Bezugshöhe zu errichten. Die von den Werkzeugen gemäß Absatz [⑷](#-koordinatensystem-und-verbindliche-bauvorgaben) ermittelten Höhenangaben sind hierfür nicht maßgeblich.
 
 c) Abweichungen von der Bezugshöhe sind zulässig, soweit die reale Vorlage dies erfordert. Dies betrifft insbesondere Verkehrswege, Brücken, Bauwerke in Hang- oder Hügellage sowie sonstige Bauwerke, deren Höhenlage durch den Geländeverlauf bestimmt wird.
 
-d) In den Fällen des Absatzes c) dürfen die von den Werkzeugen gemäß Absatz [⑷](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-5-%E2%80%93-%C3%96ffentliche-Ordnung#-koordinatensystem-und-koordinatenrechner) ermittelten Höhenangaben sowie topographische Darstellungen als Orientierung herangezogen werden; sie sind jedoch nicht verbindlich.
+d) In den Fällen des Absatzes c) dürfen die von den Werkzeugen gemäß Absatz [⑷](#-koordinatensystem-und-verbindliche-bauvorgaben) ermittelten Höhenangaben sowie topographische Darstellungen als Orientierung herangezogen werden; sie sind jedoch nicht verbindlich.
 
-e) Der Schutz gemäß Absatz [⑷ c)](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-5-%E2%80%93-%C3%96ffentliche-Ordnung#-koordinatensystem-und-koordinatenrechner) bezieht sich auf die waagerechte Positionierung eines Bauwerks. Für die Höhenlage gilt er entsprechend, sofern der Spieler sich an der Bezugshöhe gemäß Absatz a) oder in den Fällen des Absatzes c) an einer nachvollziehbaren Orientierung ausgerichtet hat.
+e) Der Schutz gemäß Absatz [⑷ c)](#-koordinatensystem-und-verbindliche-bauvorgaben) bezieht sich auf die waagerechte Positionierung eines Bauwerks. Für die Höhenlage gilt er entsprechend, sofern der Spieler sich an der Bezugshöhe gemäß Absatz a) oder in den Fällen des Absatzes c) an einer nachvollziehbaren Orientierung ausgerichtet hat.
 
 ### ⑹ Nutzung öffentlichen Landes
 
-a) Auf nicht erworbenem (öffentlichem) Land ist der Abbau von Blöcken technisch durch ForgeEssentials grundsätzlich unterbunden; ausgenommen hiervon sind Holz und Pflanzen, welche frei geerntet werden dürfen.
+a) Auf nicht erworbenem (öffentlichem) Land ist der Abbau von Blöcken technisch durch ForgeEssentials grundsätzlich unterbunden; ausgenommen hiervon sind Holz und Pflanzen, welche frei geerntet werden dürfen. Als öffentliches Land gilt auch der nicht erworbene Raum ober- und unterhalb von Grundstücken.
 
 b) Trotz der technischen Freigabe ist beim Ernten von Holz und Pflanzen auf öffentlichem Land Rücksicht auf das Gesamtbild und die Nachhaltigkeit der Umgebung zu nehmen; großflächige Rodungen ohne erkennbaren Zweck sind zu vermeiden.
 

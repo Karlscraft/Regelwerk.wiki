@@ -24,7 +24,7 @@
 
 [§ 12 – Chat‐Verhalten und Umgangston](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-12-%E2%80%93-Chat%E2%80%90Verhalten-und-Umgangston)
 
-[§ 13 – Hacks, Cheat‐Clients und unzulässig](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-13-%E2%80%93-Hacks,-Cheat%E2%80%90Clients-und-unzul%C3%A4ssige-Modifikationen)
+[§ 13 – Hacks, Cheat‐Clients und unzulässige Modifikationen](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-13-%E2%80%93-Hacks,-Cheat%E2%80%90Clients-und-unzul%C3%A4ssige-Modifikationen)
 
 [§ 14 – Serverinternes Gericht](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-14-%E2%80%93-Serverinternes-Gericht)
 
@@ -36,4 +36,6 @@
 
 [§ 18 – Integrität der Serververwaltung und Pay2Win‐Verbot](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-18-%E2%80%93-Integrit%C3%A4t-der-Serververwaltung-und-Pay2Win%E2%80%90Verbot)
 
+[§ 19 – Schwerverletzte Spieler, Erste Hilfe und Wiederbelebung](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung)
 
+[§ 20 – Bauvorschriften](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-20-%E2%80%93-Bauvorschriften)

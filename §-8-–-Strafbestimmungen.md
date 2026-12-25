@@ -27,7 +27,7 @@ b) Art und Dauer der Sanktion werden durch den Richter gemäß [§ 14](https://g
 
 c) Alle Sanktionsentscheidungen ergehen grundsätzlich auf Grundlage einer Einzelfallbetrachtung unter Berücksichtigung von Schwere, Häufigkeit und Kontext des Verstoßes.
 
-d) Bei besonders schwerwiegenden IC-Straftaten kann ergänzend oder anstelle der unter [⑵ a)](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen/_edit#-sanktionen-bei-ic-straftaten) genannten Maßnahmen ein temporärer oder dauerhafter Serverausschluss gemäß [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen/_edit#-sanktionen-bei-ooc-verst%C3%B6%C3%9Fen) verhängt werden.
+d) Bei besonders schwerwiegenden IC-Straftaten kann ergänzend oder anstelle der unter [⑵ a)](#-sanktionen-bei-ic-straftaten) genannten Maßnahmen ein temporärer oder dauerhafter Serverausschluss gemäß [⑶](#-sanktionen-bei-ooc-verst%C3%B6%C3%9Fen) verhängt werden.
 
 ### ⑶ Sanktionen bei OOC-Verstößen
 

@@ -4,7 +4,7 @@ a) Im Falle eines durch technische Fehlfunktionen, Systemanomalien oder anderwei
 
 b) Eine Verpflichtung zur Meldung besteht nicht. Die Meldung dient der Aufklärung der Ursache sowie der Abwendung vergleichbarer Vorfälle.
 
-c) Beabsichtigt der betroffene Spieler, eine Entschädigung oder Wiederherstellung gemäß den nachfolgenden Absätzen zu erwirken, setzt dies eine Meldung sowie die Erfüllung der Nachweispflicht gemäß Absatz [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-nachweispflicht) voraus.
+c) Beabsichtigt der betroffene Spieler, eine Entschädigung oder Wiederherstellung gemäß den nachfolgenden Absätzen zu erwirken, setzt dies eine Meldung sowie die Erfüllung der Nachweispflicht gemäß Absatz [⑶](#-nachweispflicht) voraus.
 
 ### ⑵ Zuständigkeit
 
@@ -26,7 +26,7 @@ c) Reine Behauptungen, unvollständige Nachweise oder nachträglich rekonstruier
 
 ### ⑷ Verlust von Gegenständen durch technische Fehler
 
-a) Im Falle des Verlusts von Gegenständen infolge nicht bekannter oder nachweislich serverseitiger Fehler kann die zuständige Instanz gemäß Absatz [⑵](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-zust%C3%A4ndigkeit) nach eingehender Prüfung entscheiden, dass die verlorenen Gegenstände dem Spieler kostenfrei erneut zur Verfügung gestellt werden.
+a) Im Falle des Verlusts von Gegenständen infolge nicht bekannter oder nachweislich serverseitiger Fehler kann die zuständige Instanz gemäß Absatz [⑵](#-zust%C3%A4ndigkeit) nach eingehender Prüfung entscheiden, dass die verlorenen Gegenstände dem Spieler kostenfrei erneut zur Verfügung gestellt werden.
 
 b) Voraussetzung hierfür ist, dass der Fehler nicht durch das Verhalten des Spielers verursacht oder begünstigt wurde.
 
@@ -36,7 +36,7 @@ a) Bei Vorfällen, in denen Spieler durch Boden, Wände oder andere Strukturen h
 
 b) Als fahrlässiges Verhalten gelten insbesondere, jedoch nicht abschließend, die Nutzung von Mechaniken oder Gegenständen wie Enderperlen, Chorusfrüchten oder vergleichbaren Mitteln in potenziell instabilen oder fehleranfälligen Situationen.
 
-c) Die Beweisführung erfolgt gemäß Absatz [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-nachweispflicht).
+c) Die Beweisführung erfolgt gemäß Absatz [⑶](#-nachweispflicht).
 
 ### ⑹ Ausschluss der Entschädigung bei Fahrlässigkeit
 
@@ -50,7 +50,7 @@ b) Eine Verweigerung der Mitwirkung oder das Zurückhalten relevanter Informatio
 
 ### ⑻ Entscheidungsbefugnis
 
-a) Die Entscheidung der zuständigen Instanz gemäß Absatz [⑵](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-zust%C3%A4ndigkeit) ist endgültig und bindend. Ein Anspruch auf Entschädigung besteht nicht; es handelt sich stets um eine Einzelfallentscheidung in deren Ermessen.
+a) Die Entscheidung der zuständigen Instanz gemäß Absatz [⑵](#-zust%C3%A4ndigkeit) ist endgültig und bindend. Ein Anspruch auf Entschädigung besteht nicht; es handelt sich stets um eine Einzelfallentscheidung in deren Ermessen.
 
 ### ⑼ Missbrauch
 
@@ -64,7 +64,7 @@ a) Spieler sind angehalten, bei wertvollen Gegenständen oder riskanten Aktivit�
 
 ### ⑾ Datenschutz bei Beweismaterial
 
-a) Im Rahmen der Beweisführung gemäß Absatz [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-10-%E2%80%93-Technisch-bedingte-Vorf%C3%A4lle,-Verlust-von-Gegenst%C3%A4nden-und-Schadensregulierung#-nachweispflicht) können zwangsläufig auch andere Spieler in Bild- oder Tonaufnahmen erscheinen.
+a) Im Rahmen der Beweisführung gemäß Absatz [⑶](#-nachweispflicht) können zwangsläufig auch andere Spieler in Bild- oder Tonaufnahmen erscheinen.
 
 b) Mit der Anerkennung dieses Grundgesetzes gemäß [§ 1 ⑴](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-1-%E2%80%93-Allgemeine-Bestimmungen#-geltungsbereich) erklärt sich jeder Spieler damit einverstanden, dass im Rahmen der Konfliktbearbeitung und Schadensregulierung entsprechende Aufnahmen erstellt, eingereicht und durch die zuständige Instanz sowie, bei Verfahren innerhalb der Spielfiktion, durch den Richter eingesehen werden können.
 

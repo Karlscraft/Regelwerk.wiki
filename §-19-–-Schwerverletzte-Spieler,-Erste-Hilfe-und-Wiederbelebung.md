@@ -33,7 +33,7 @@ d) Ein Anspruch auf Belohnung oder sonstige Gegenleistung für die geleistete Re
 
 a) Unterlässt ein Spieler innerhalb der Oberwelt die Rettung oder Betreuung eines schwerverletzten Spielers, obwohl ihm dies möglich und zumutbar gewesen wäre, stellt dies einen Verstoß gegen diesen Paragrafen dar.
 
-b) Mit der Ausgabe der Notrufmeldung gemäß Absatz [⑵](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-notrufmeldung) gilt die Kenntnis von der Notlage für alle zu diesem Zeitpunkt anwesenden Spieler als gegeben. Die Berufung auf Unkenntnis ist ausgeschlossen, sofern nicht nachgewiesen wird, dass die Meldung dem betreffenden Spieler technisch nicht zugegangen ist.
+b) Mit der Ausgabe der Notrufmeldung gemäß Absatz [⑵](#-notrufmeldung) gilt die Kenntnis von der Notlage für alle zu diesem Zeitpunkt anwesenden Spieler als gegeben. Die Berufung auf Unkenntnis ist ausgeschlossen, sofern nicht nachgewiesen wird, dass die Meldung dem betreffenden Spieler technisch nicht zugegangen ist.
 
 c) Den in der Notrufmeldung als nächstgelegen benannten Spieler trifft eine gesteigerte Verantwortung zur Hilfeleistung. Die Pflicht der übrigen anwesenden Spieler bleibt hiervon unberührt.
 
@@ -43,13 +43,13 @@ e) Dieser Absatz konkretisiert für das Spielgeschehen den allgemeinen Auslegung
 
 ### ⑸ Selbstbestimmungsrecht des Schwerverletzten
 
-a) Ein schwerverletzter Spieler kann innerhalb der Frist gemäß Absatz [⑴ b)](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-grundsatz) selbst entscheiden, ob er auf Rettung wartet oder seinen Zustand vorzeitig beendet.
+a) Ein schwerverletzter Spieler kann innerhalb der Frist gemäß Absatz [⑴ b)](#-grundsatz) selbst entscheiden, ob er auf Rettung wartet oder seinen Zustand vorzeitig beendet.
 
 b) Die Möglichkeit der vorzeitigen Beendigung besteht insbesondere, damit der Spieler nicht auf unbestimmte Zeit handlungsunfähig bleibt, wenn kein anderer Spieler online oder in erreichbarer Nähe ist.
 
-c) Die Ausübung dieses Rechts stellt keinen Regelverstoß dar. Die Pflicht der übrigen Spieler gemäß Absatz [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-pflicht-zur-hilfeleistung) bleibt hiervon unberührt.
+c) Die Ausübung dieses Rechts stellt keinen Regelverstoß dar. Die Pflicht der übrigen Spieler gemäß Absatz [⑶](#-pflicht-zur-hilfeleistung) bleibt hiervon unberührt.
 
-d) Nach Ablauf der Frist oder nach vorzeitiger Beendigung ist ein Respawn möglich; die Vermögensfolgen gemäß Absatz [⑹](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-verm%C3%B6gensfolgen-des-todes) treten ein.
+d) Nach Ablauf der Frist oder nach vorzeitiger Beendigung ist ein Respawn möglich; die Vermögensfolgen gemäß Absatz [⑹](#-verm%C3%B6gensfolgen-des-todes) treten ein.
 
 ### ⑹ Vermögensfolgen des Todes
 
@@ -71,12 +71,12 @@ a) Tritt der Zustand der Schwerverletzung erkennbar infolge eines technischen Fe
 
 b) Eine Verpflichtung zur Meldung besteht insoweit nicht. Die Meldung dient ausschließlich der Aufklärung der Ursache sowie der Abwendung vergleichbarer Vorfälle.
 
-c) Die Frist gemäß Absatz [⑴ b)](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-grundsatz), die Rettungspflicht gemäß Absatz [⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-pflicht-zur-hilfeleistung) sowie die Vermögensfolgen gemäß Absatz [⑹](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-verm%C3%B6gensfolgen-des-todes) gelten auch in diesem Fall unverändert.
+c) Die Frist gemäß Absatz [⑴ b)](#-grundsatz), die Rettungspflicht gemäß Absatz [⑶](#-pflicht-zur-hilfeleistung) sowie die Vermögensfolgen gemäß Absatz [⑹](#-verm%C3%B6gensfolgen-des-todes) gelten auch in diesem Fall unverändert.
 
 ### ⑻ Sanktionen
 
-a) Ein Verstoß gegen Absatz [⑷](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-unterlassene-hilfeleistung) gilt als In-Character-Straftat im Sinne des [§ 8 ⑴ b)](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen#-unterscheidung-zwischen-ic--und-ooc-verst%C3%B6%C3%9Fen) und wird durch den Richter im Rahmen eines Verfahrens gemäß [§ 14](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-14-%E2%80%93-Serverinternes-Gericht) mit den in [§ 8 ⑵](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen#-sanktionen-bei-ic-straftaten) vorgesehenen Mitteln geahndet.
+a) Ein Verstoß gegen Absatz [⑷](#-unterlassene-hilfeleistung) gilt als In-Character-Straftat im Sinne des [§ 8 ⑴ b)](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen#-unterscheidung-zwischen-ic--und-ooc-verst%C3%B6%C3%9Fen) und wird durch den Richter im Rahmen eines Verfahrens gemäß [§ 14](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-14-%E2%80%93-Serverinternes-Gericht) mit den in [§ 8 ⑵](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen#-sanktionen-bei-ic-straftaten) vorgesehenen Mitteln geahndet.
 
-b) Todesmissbrauch gemäß Absatz [⑹ f)](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-verm%C3%B6gensfolgen-des-todes) wird als Out-of-Character-Verstoß mit den in [§ 8 ⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen#-sanktionen-bei-ooc-verst%C3%B6%C3%9Fen) vorgesehenen Mitteln geahndet; [§ 17 ⑷](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-17-%E2%80%93-Wirtschaftssystem#-missbrauch) gilt entsprechend.
+b) Todesmissbrauch gemäß Absatz [⑹ f)](#-verm%C3%B6gensfolgen-des-todes) wird als Out-of-Character-Verstoß mit den in [§ 8 ⑶](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-8-%E2%80%93-Strafbestimmungen#-sanktionen-bei-ooc-verst%C3%B6%C3%9Fen) vorgesehenen Mitteln geahndet; [§ 17 ⑷](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-17-%E2%80%93-Wirtschaftssystem#-missbrauch) gilt entsprechend.
 
-c) Dem Todesmissbrauch steht gleich, wer den Tod eines anderen Spielers zu den in Absatz [⑹ f)](https://github.com/Karlscraft/Regelwerk/wiki/%C2%A7-19-%E2%80%93-Schwerverletzte-Spieler,-Erste-Hilfe-und-Wiederbelebung#-verm%C3%B6gensfolgen-des-todes) genannten Zwecken absichtlich herbeiführt oder hierüber eine Absprache trifft.
+c) Dem Todesmissbrauch steht gleich, wer den Tod eines anderen Spielers zu den in Absatz [⑹ f)](#-verm%C3%B6gensfolgen-des-todes) genannten Zwecken absichtlich herbeiführt oder hierüber eine Absprache trifft.

@@ -1,28 +1,17 @@
 ### ⑴ Grundsatz
 
-a) Die Erstellung eigener Dimensionen mittels entsprechender Modifikationen (insbesondere, jedoch nicht abschließend, Mystcraft, RFTools Dimensions oder vergleichbare Systeme) stellt einen genehmigungspflichtigen Vorgang dar und unterliegt besonderen regulatorischen Bestimmungen.
+a) Jeder Spieler ist berechtigt, mittels RFTools Dimensions und Mystcraft eigene Dimensionen zu erstellen. Eine vorherige Anmeldung oder Genehmigung ist hierfür nicht erforderlich.
 
-### ⑵ Genehmigungspflicht
+### ⑵ Kosten
 
-a) Vor der Erstellung einer eigenen Dimension ist zwingend eine vorherige Anmeldung bei der zuständigen Serveradministration vorzunehmen.
+a) Kosten fallen ausschließlich bei der Erzeugung neuer Chunks an. Der Unterhalt einer Dimension ist kostenfrei.
 
-b) Die Erstellung darf erst nach ausdrücklicher Zustimmung durch einen Administrator oder eine gleichwertig befugte Instanz erfolgen.
+b) Je Kubikmeter erzeugten Raumes werden automatisch erhoben:
 
-c) Eine eigenmächtige Erstellung ohne vorherige Genehmigung ist unzulässig.
+- Ⅰ) bei RFTools Dimensions 1.000 RF,
+- Ⅱ) bei Mystcraft 1 €; ist das Geldguthaben aufgebraucht, stattdessen 1 EMC.
 
-### ⑶ Kosten und Zahlungsabwicklung
-
-a) Die Erstellung einer eigenen Dimension ist mit erheblichen Kosten verbunden. Die Höhe des jeweils geltenden Betrages wird durch die Serveradministration festgelegt und in geeigneter Form bekannt gegeben.
-
-b) Die vollständige Zahlung des entsprechenden Betrages ist vor Beginn der Erstellung zu leisten.
-
-c) Die Abbuchung erfolgt durch die Serveradministration; ein eigenständiges Umgehen oder Verzögern der Zahlung ist nicht zulässig.
-
-### ⑷ Durchführung der Erstellung
-
-a) Nach erfolgter Genehmigung und abgeschlossener Zahlung ist der Spieler berechtigt, die Dimension eigenständig unter Verwendung der hierfür vorgesehenen technischen Mechanismen zu erstellen.
-
-### ⑸ Eigentum und Nutzung
+### ⑶ Eigentum und Nutzung
 
 a) Die erstellte Dimension gilt als exklusiver Besitz des jeweiligen Spielers.
 
@@ -30,27 +19,24 @@ b) Der Zugriff auf diese Dimension obliegt ausschließlich dem Eigentümer sowie
 
 c) Die Serveradministration behält sich das jederzeitige Betretungsrecht zur Durchführung von Sichtprüfungen und Kontrollen vor.
 
-### ⑹ Endgültigkeit
-  
+### ⑷ Endgültigkeit
+
 a) Die Erstellung einer Dimension ist als endgültiger Vorgang zu betrachten.
 
 b) Ein Anspruch auf Löschung, Rückerstattung oder nachträgliche Änderung besteht grundsätzlich nicht.
 
-### ⑺ Technische und organisatorische Einschränkungen
+### ⑸ Technische und organisatorische Einschränkungen
 
-a) Die Serveradministration ist berechtigt, die Genehmigung zu verweigern, sofern technische, organisatorische oder leistungsbezogene Gründe gegen die Erstellung sprechen.
+a) Die Serveradministration ist berechtigt, die Erstellung weiterer Dimensionen im Einzelfall zu untersagen, sofern technische, organisatorische oder leistungsbezogene Gründe dagegen sprechen.
 
 b) Bereits bestehende Dimensionen können im Einzelfall eingeschränkt oder reguliert werden, sofern sie den Serverbetrieb beeinträchtigen.
 
-### ⑻ Zuwiderhandlungen  
-a) Die unerlaubte Erstellung einer Dimension ohne vorherige Genehmigung stellt einen schwerwiegenden Regelverstoß dar.
+### ⑹ Zuwiderhandlungen
 
-b) Da bei der Erstellung automatisch serverseitige Datenstrukturen (insbesondere neue Verzeichnisse) erzeugt werden, ist ein Versuch der Verschleierung zwecklos.
+a) Jeglicher Versuch, die Kostenerhebung gemäß Absatz ⑵ oder Kontrollmechanismen zu umgehen, wird als vorsätzlicher und schwerwiegender Regelverstoß gewertet.
 
-c) Verstöße können mit empfindlichen Sanktionen bis hin zum dauerhaften Ausschluss vom Server geahndet werden.
+b) Verstöße können mit empfindlichen Sanktionen bis hin zum dauerhaften Ausschluss vom Server geahndet werden.
 
-d) Jeglicher Versuch, die Genehmigungspflicht, Zahlungsmodalitäten oder Kontrollmechanismen zu umgehen, wird als vorsätzlicher Regelverstoß gewertet und entsprechend sanktioniert.
+### ⑺ Ergänzende Bestimmungen
 
-### ⑼ Ergänzende Bestimmungen
-
-a) Weitere Details, insbesondere zur Berechnung der Kosten, zur technischen Umsetzung sowie zu Nutzungsrichtlinien, können in gesonderten Dokumentationen geregelt sein und sind ebenfalls verbindlich.
+a) Weitere Details, insbesondere zur technischen Umsetzung sowie zu Nutzungsrichtlinien, können in gesonderten Dokumentationen geregelt sein und sind ebenfalls verbindlich.
